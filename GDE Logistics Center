@@ -1,0 +1,193 @@
+GDE Logistics Center – Farming Simulator 25
+# GDE Logistikzentrum | GDE Logistics Center | Centre Logistique GDE
+
+**Farming Simulator 25 – Standalone Mod**
+
+**Author:** Lars Maier – GDE Transporte  
+**Version:** 1.1.0.0
+
+---
+
+# 🇩🇪 Deutsch
+
+## GDE Logistikzentrum
+
+Ein modernes, umfangreich ausgestattetes Logistikzentrum für Farming Simulator 25. Das Gebäude verbindet klassische Speditionslogistik mit automatisierter Palettenannahme, Wiegetechnik und einem umfangreichen Lagersystem.
+
+### GDE Logistikzentrum
+
+- Modernes Speditionsgebäude mit ca. 80 × 100 m einschließlich Betriebshof
+- 16 Verladerampen mit Rolltoren
+- Hydraulische Überladebrücken und Torabdichtungen
+- Durchfahrtshalle mit seitlichen Überladebrücken
+- Automatische Palettenannahme
+- Zwei Fahrzeugwaagen mit LED-Anzeige
+- Brutto- und Taragewichtsermittlung
+- Automatische Erstellung von Wiegescheinen
+- Übergabe und Verwaltung der Wiegescheine im Büro
+- Abrechnung von Lieferungen anderer Höfe mit Freigabe durch den Eigentümer
+- Hauptlager mit 5.000 Paletten Kapazität
+- Regallager in der Halle und auf der Galerie
+- Palettenauslagerung über drei Büro-Arbeitsplätze
+- Bestandsübersicht im Dispositionsbüro
+- Empfang, Wartebereich, Disposition und Besprechungsraum
+- Aufzug zur Galerie
+- Innen- und Außenbeleuchtung mit Automatik-, Ein- und Ausschaltung
+
+### GDE Profi Trailer
+
+Zusätzlich enthält der Mod einen eigenen GDE Profi Trailer.
+
+- Abschaltbares Autoload-System
+- Semi-Autoload: Paletten können mit dem Stapler abgesetzt werden und bewegen sich automatisch zum nächsten freien Ladeplatz.
+- Individuelle Farbwahl
+- Einstellbare Entladeseite und Reichweite
+- Verschiebbarer Entlademarker
+- Heckbereich anhebbar und absenkbar
+
+### Standardsteuerung
+
+| Funktion | Taste |
+|---|---|
+| Autoload ein/aus | Alt + U |
+| Laden | Shift + R |
+| Entladen | Shift + I |
+| Entladeseite | Alt + K |
+| Reichweite | Alt + H |
+| Entlademarkierung | Alt + M |
+| Markierung bewegen | Alt + Pfeiltasten |
+| Heck heben/senken | Alt + J |
+
+Die Steuerung für die Einlagerung und das Auslagerungsmenü kann in den Spieleinstellungen angepasst werden.
+
+### Kompatibilität und Hinweise
+
+Dieses Projekt ist die eigenständige Version des GDE Logistikzentrums.
+
+Das Logistikzentrum ist außerdem Bestandteil des GDE Logistikzentrum – Komplettpakets.
+
+**Wichtig:** Den Einzel-Mod nicht gleichzeitig mit dem Komplettpaket verwenden.
+
+---
+
+# 🇬🇧 English
+
+## GDE Logistics Center
+
+A modern and fully equipped logistics center for Farming Simulator 25. The building combines traditional freight forwarding operations with automatic pallet intake, vehicle weighing technology and an extensive storage system.
+
+### GDE Logistics Center
+
+- Modern logistics building, approximately 80 × 100 m including the yard
+- 16 loading docks with roller doors
+- Hydraulic dock levellers and dock seals
+- Drive-through loading hall with side loading bridges
+- Automatic pallet intake
+- Two vehicle weighbridges with LED displays
+- Gross and tare weight calculation
+- Automatic generation of weighing slips
+- Weighing slip submission and management in the office
+- Payment processing for deliveries from other farms, approved by the owner
+- Main storage capacity of 5,000 pallets
+- Rack storage inside the hall and on the upper gallery
+- Pallet retrieval through three office workstations
+- Stock overview in the dispatch office
+- Reception, waiting area, dispatch and meeting room
+- Elevator to the upper gallery
+- Indoor and outdoor lighting with automatic, on and off modes
+
+### GDE Profi Trailer
+
+The mod also includes a dedicated GDE Profi Trailer.
+
+- Switchable autoload system
+- Semi-autoload: Pallets can be placed manually using a forklift and automatically move to the next available loading position.
+- Customizable colours
+- Adjustable unloading side and loading range
+- Movable unloading marker
+- Adjustable rear section
+
+### Default Controls
+
+| Function | Key |
+|---|---|
+| Toggle autoload | Alt + U |
+| Load | Shift + R |
+| Unload | Shift + I |
+| Unloading side | Alt + K |
+| Loading range | Alt + H |
+| Unloading marker | Alt + M |
+| Move marker | Alt + Arrow Keys |
+| Raise/lower rear | Alt + J |
+
+Controls for pallet storage and the retrieval menu can be customized in the game settings.
+
+### Compatibility and Notes
+
+This project is the standalone version of the GDE Logistics Center.
+
+The logistics center is also included in the GDE Logistics Center – Complete Pack.
+
+**Important:** Do not use this standalone mod together with the Complete Pack.
+
+---
+
+# 🇫🇷 Français
+
+## Centre Logistique GDE
+
+Un centre logistique moderne et entièrement équipé pour Farming Simulator 25. Le bâtiment associe les opérations classiques de transport et de logistique à la réception automatique des palettes, aux systèmes de pesage des véhicules et à un vaste espace de stockage.
+
+### Centre Logistique GDE
+
+- Bâtiment logistique moderne d'environ 80 × 100 m, cour comprise
+- 16 quais de chargement avec portes roulantes
+- Niveleurs de quai hydrauliques et sas d'étanchéité
+- Hall traversant avec passerelles latérales de chargement
+- Réception automatique des palettes
+- Deux ponts-bascules avec affichage LED
+- Calcul du poids brut et de la tare
+- Génération automatique des bons de pesée
+- Remise et gestion des bons de pesée au bureau
+- Paiement des livraisons effectuées par d'autres fermes après validation du propriétaire
+- Entrepôt principal d'une capacité de 5 000 palettes
+- Rayonnages dans le hall et sur la galerie supérieure
+- Retrait des palettes depuis trois postes de travail au bureau
+- Vue d'ensemble des stocks dans le bureau de planification
+- Accueil, salle d'attente, bureau de répartition et salle de réunion
+- Ascenseur vers la galerie supérieure
+- Éclairage intérieur et extérieur avec modes automatique, marche et arrêt
+
+### GDE Profi Trailer
+
+Le mod comprend également une remorque GDE Profi Trailer.
+
+- Système autoload activable et désactivable
+- Semi-autoload : les palettes peuvent être déposées manuellement avec un chariot élévateur et se déplacent automatiquement vers le prochain emplacement libre.
+- Choix personnalisé des couleurs
+- Côté et portée de déchargement réglables
+- Marqueur de déchargement déplaçable
+- Partie arrière réglable en hauteur
+
+### Commandes par défaut
+
+| Fonction | Touche |
+|---|---|
+| Activer/désactiver l'autoload | Alt + U |
+| Charger | Shift + R |
+| Décharger | Shift + I |
+| Côté de déchargement | Alt + K |
+| Portée de chargement | Alt + H |
+| Marqueur de déchargement | Alt + M |
+| Déplacer le marqueur | Alt + Flèches |
+| Lever/abaisser l'arrière | Alt + J |
+
+Les commandes de stockage et du menu de retrait peuvent être personnalisées dans les paramètres du jeu.
+
+### Compatibilité et remarques
+
+Ce projet est la version autonome du Centre Logistique GDE.
+
+Le centre logistique est également inclus dans le pack complet GDE Logistics Center – Complete Pack.
+
+**Important :** Ne pas utiliser ce mod autonome en même temps que le pack complet.
